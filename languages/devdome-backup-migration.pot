@@ -1,0 +1,2909 @@
+# Copyright (C) 2026 DevDome
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DevDome Backup & Migration 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/devdome-backup-migration\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T09:50:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: devdome-backup-migration\n"
+
+#. Plugin Name of the plugin
+#: devdome-backup-migration.php
+msgid "DevDome Backup & Migration"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: devdome-backup-migration.php
+msgid "https://devdome.com/wp-plugins/"
+msgstr ""
+
+#. Description of the plugin
+#: devdome-backup-migration.php
+msgid "Update Guard: a free automatic restore point, verification and rollback for every WordPress update: plus verified full-site backup, restore and migration. Completely free, no account required."
+msgstr ""
+
+#. Author of the plugin
+#: devdome-backup-migration.php
+msgid "DevDome"
+msgstr ""
+
+#. Author URI of the plugin
+#: devdome-backup-migration.php
+msgid "https://devdome.com"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:86
+#: includes/Admin/dbm-admin.php:869
+msgid "Working…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:87
+msgid "Done"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:88
+msgid "There was a problem"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:89
+msgid "Network error."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:90
+#: includes/Admin/dbm-admin.php:841
+#: includes/Admin/dbm-admin.php:893
+#: includes/Admin/dbm-admin.php:935
+msgid "Close"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:91
+msgid "Reload"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:92
+msgid "Open Site"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:93
+#: includes/Admin/dbm-admin.php:935
+msgid "Please confirm"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:94
+#: includes/Admin/dbm-admin.php:940
+msgid "Confirm"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:95
+msgid "Notice"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:96
+msgid "Delete this backup? This cannot be undone."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:97
+msgid "Could not start the drill."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:98
+msgid "Could not cancel."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:99
+#: includes/Admin/dbm-screen-backups.php:63
+#: includes/Admin/dbm-screen-backups.php:145
+msgid "Pause"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:100
+msgid "Resume"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:101
+msgid "Pausing after the current chunk..."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:102
+msgid "Paused. Click Resume to continue."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:103
+msgid "Cancel this backup? The partial file is discarded; finished backups are not touched."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:104
+msgid "Cancel this upload? The partial file is discarded."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:105
+msgid "Cancel this restore? Nothing live has changed yet; your site stays as it is."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:106
+msgid "Keep This Restore"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:107
+#: includes/Admin/dbm-screen-update-guard.php:98
+msgid "Roll Back"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:108
+msgid "Keep the restored site? The previous folders are removed now and the previous tables in 24 hours."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:109
+msgid "Trial run starting: nothing on this network is changed. Backups of the sites wait until it has finished."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:110
+#: includes/dbm-restore-archive.php:6157
+msgid "Trial run finished: the preparation passed. Nothing was changed."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:111
+msgid "The user accounts could not be counted."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:112
+msgid "{sites} sites, {tables} database tables, {files} files and {users} user accounts were brought into working copies on this server in {seconds} seconds, given their new addresses and checked against the plan. The working copies were removed again."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:113
+msgid "What a trial cannot show: that the sites load at their new addresses. Nothing was switched, so no page of the moved network was served. The real move checks every site after the switch and can be rolled back."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:114
+msgid "These working copies of the trial could not be removed yet and are tried again by the next maintenance run: {left}."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:115
+msgid "Trial run, nothing is changed: "
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:116
+#: includes/Admin/dbm-admin.php:916
+msgid "Test This Move First"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:117
+msgid "Test This Restore First"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:118
+msgid "Trial run starting: nothing on this site is changed. Backups wait until it has finished."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:119
+msgid "{tables} database tables and {files} files were brought into working copies on this server in {seconds} seconds and checked. The working copies were removed again."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:120
+msgid "What a trial cannot show: that the site loads after the switch. Nothing was switched. The restore itself checks that after the switch and can be rolled back."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:121
+msgid "Accounts: the backup holds {total}. A restore would make {made} new accounts here, give {role} accounts that exist here another role and leave {same} as they are. {unsure} are uncertain (only the login or only the email is the same): no role is given to those, and you decide."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:122
+msgid "User In The Backup"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:123
+msgid "What A Restore Would Do"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:124
+msgid "Role changes from {from} to {to}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:125
+msgid "no role"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:126
+msgid "Uncertain: taken for the account {here} of this site ({why}). That account keeps its role, and the posts and comments of this user of the backup go to it."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:127
+msgid "same login, another email"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:128
+msgid "same email, another login"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:129
+msgid "New account, with the role {to}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:130
+msgid "New account, without a role"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:131
+msgid "{n} more accounts are not listed here; the numbers above count them."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:132
+msgid "The restore matches the accounts again when it runs, so an account made or changed after this trial is seen then."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:133
+msgid "Keep the restored network? The previous folders and the previous tables of every other site are removed now, and the main site's previous tables in 24 hours. After this the restore cannot be rolled back."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:134
+msgid "Put the previous site back? The restored tables and folders are swapped out again."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:135
+msgid "Type the destination hostname exactly to continue."
+msgstr ""
+
+#. translators: {size} is a file size, {files} a number of files.
+#: includes/Admin/dbm-admin.php:137
+msgid "{size} · {files} files"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:138
+#: includes/Admin/dbm-screen-overview.php:187
+msgid "verified"
+msgstr ""
+
+#. translators: {n} is a number of files that were skipped.
+#: includes/Admin/dbm-admin.php:140
+msgid "{n} skipped (see log)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:141
+msgid "consistent snapshot"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:142
+msgid "the whole network"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:143
+msgid "this site only"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:144
+msgid "scheduled"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:145
+msgid "Download"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:146
+msgid "Restore Drill"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:147
+#: includes/Admin/dbm-admin.php:861
+#: includes/Admin/dbm-screen-points.php:102
+msgid "Restore"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:148
+msgid "file missing"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:149
+#: includes/Admin/dbm-screen-points.php:23
+msgid "Ready"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:150
+msgid "The backup list could not be read. The backups on disk are unchanged."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:151
+msgid "The upload could not be discarded"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:152
+msgid "Try Again"
+msgstr ""
+
+#. translators: {files} is a number of files.
+#: includes/Admin/dbm-admin.php:154
+msgid "{files} files"
+msgstr ""
+
+#. translators: {when} is the date and time the backup was taken.
+#: includes/Admin/dbm-admin.php:156
+msgid "Delete backup from {when}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:157
+msgid "Preflight failed."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:158
+msgid "A required check failed. Restore stays disabled."
+msgstr ""
+
+#. translators: {sites} and {users} are numbers.
+#: includes/Admin/dbm-admin.php:160
+msgid "This backup is of another network. Bringing it here replaces this whole network: its {sites} sites and its {users} user accounts go, and the sites and accounts of the backup take their place. Afterwards you log in with an account of the network in the backup."
+msgstr ""
+
+#. translators: {address} is a site address.
+#: includes/Admin/dbm-admin.php:162
+msgid "{address} (its own domain, kept)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:163
+msgid "Site In The Backup"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:164
+msgid "Sites In This Backup"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:165
+msgid "Address Here"
+msgstr ""
+
+#. translators: {list} is a list of site addresses.
+#: includes/Admin/dbm-admin.php:167
+msgid "Sites that are here now and are not in the backup leave with this restore: {list}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:168
+msgid "works"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:169
+msgid "answered with an error"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:170
+msgid "could not be reached"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:171
+msgid "answered, but not from this installation"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:172
+msgid "not checked"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:173
+msgid "Loading preflight…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:174
+msgid "Converting to the verified format…"
+msgstr ""
+
+#. translators: {phase} is the current conversion phase, {entries} an optional entry count.
+#: includes/Admin/dbm-admin.php:176
+msgid "Converting… ({phase}{entries})"
+msgstr ""
+
+#. translators: {n} is a number of archive entries.
+#: includes/Admin/dbm-admin.php:178
+msgid ", {n} entries"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:179
+msgid "Reload This Page"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:180
+msgid "Creating restore point…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:181
+msgid "Created (marked incomplete: a row/file could not be captured)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:182
+msgid "Restore point created."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:183
+msgid "View Restore Points"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:184
+msgid "Could not create a restore point."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:185
+msgid "Restoring…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:186
+msgid "Restored. Could not auto-verify on this host. Please load your site to confirm."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:187
+msgid "Restored. Loaded OK, no new fatals detected."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:188
+msgid "Restored, but the site check failed afterwards. Load your site and check it before doing anything else."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:189
+msgid "Restored."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:190
+msgid "Restore failed. Your site is unchanged."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:191
+msgid "Network error during restore: the outcome is unknown. Reload this page to see the restore state before doing anything else."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:192
+msgid "this restore point"
+msgstr ""
+
+#. translators: {label} is the restore point label.
+#: includes/Admin/dbm-admin.php:194
+msgid "This replaces \"{label}\". Anything changed since then in the covered area will be lost. Your user accounts and wp-config.php are not touched."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:195
+msgid "the snapshotted files + the covered database tables"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:196
+msgid "Checking…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:197
+#: includes/Admin/dbm-screen-points.php:95
+msgid "Preview"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:198
+msgid "This restore point validated cleanly. It can be restored safely; no changes were made."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:199
+msgid "This restore point could NOT be validated: "
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:200
+#: includes/Admin/dbm-screen-points.php:107
+#: includes/Admin/dbm-screen-settings.php:123
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:201
+msgid "Delete Restore Point"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:202
+msgid "Delete this restore point? This cannot be undone."
+msgstr ""
+
+#. translators: 1: first row number, 2: last row number, 3: total rows (the pager, DESIGN.md 21.8).
+#: includes/Admin/dbm-admin.php:204
+#, php-format
+msgid "%1$s-%2$s of %3$s"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:205
+msgid "Show per page:"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:206
+msgid "Previous page"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:207
+msgid "Next page"
+msgstr ""
+
+#. translators: %d: page number (the pager button label).
+#: includes/Admin/dbm-admin.php:209
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:210
+msgid "Could not delete."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:211
+msgid "Undo the last change? This restores the pre-change restore point."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:212
+msgid "Undoing last change…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:213
+msgid "Running preflight…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:214
+#: includes/Admin/dbm-screen-update-guard.php:82
+msgid "Run Preflight And Enable Update Guard"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:215
+msgid "Update Guard is now ON. Reloading…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:216
+msgid "A required check failed. Fix it, then run the preflight again. Update Guard stays off."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:217
+msgid "Testing…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:218
+#: includes/Admin/dbm-screen-settings.php:162
+msgid "Re-Run Test"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:219
+msgid "Copied"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:220
+#: includes/Admin/dbm-screen-settings.php:201
+msgid "Copy Link"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:221
+msgid "Preparing your database…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:222
+msgid "Scanning your files…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:223
+msgid "Writing the manifest…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:224
+msgid "Verifying the finished backup (re-reading every file)…"
+msgstr ""
+
+#. translators: {done}/{total} are byte sizes, {doneFiles}/{totalFiles} file counts, {pct} a percentage.
+#: includes/Admin/dbm-admin.php:226
+msgid "Backing up {done} of {total} · {doneFiles} of {totalFiles} files ({pct}%)"
+msgstr ""
+
+#. translators: {error} is the error message.
+#: includes/Admin/dbm-admin.php:228
+msgid "Backup failed: {error}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:229
+msgid "Backup complete + verified."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:230
+msgid "Backup failed (network). It can be resumed by reloading this page."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:231
+#: includes/Admin/dbm-screen-backups.php:58
+msgid "Starting…"
+msgstr ""
+
+#. translators: {error} is the error message.
+#: includes/Admin/dbm-admin.php:233
+msgid "Could not start: {error}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:234
+msgid "Could not start (network)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:235
+msgid "Cancelling…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:236
+msgid "unknown error"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:237
+msgid "unknown"
+msgstr ""
+
+#. translators: {phase} is the drill phase name.
+#: includes/Admin/dbm-admin.php:239
+msgid "Restore drill running ({phase})…"
+msgstr ""
+
+#. translators: {error} is the error message.
+#: includes/Admin/dbm-admin.php:241
+msgid "Restore drill FAILED: {error}. This backup may not be restorable."
+msgstr ""
+
+#. translators: {seconds} is a duration in seconds, {files} a number of files.
+#: includes/Admin/dbm-admin.php:243
+msgid "Restore drill PASSED ({seconds}s, {files} files verified). This backup is restorable."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:244
+msgid "Restore drill starting…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:245
+msgid "Starting upload…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:246
+msgid "Could not start upload"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:247
+msgid "Verifying the upload…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:248
+msgid "This file is not usable"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:249
+msgid "This is a backup of <b>this site</b>."
+msgstr ""
+
+#. translators: {site} is the source site URL.
+#: includes/Admin/dbm-admin.php:251
+msgid "This backup is from <b>{site}</b> (restoring will move that site here)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:252
+msgid "Legacy backup (unverified format)"
+msgstr ""
+
+#. translators: {date} is a date, {size} a file size, {files} a number of files.
+#: includes/Admin/dbm-admin.php:254
+msgid "Made {date} · {size} · {files} files."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:255
+msgid "This older format must be converted to the verified format before it can be restored."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:256
+msgid "Valid verified backup"
+msgstr ""
+
+#. translators: {date} is a date, {size} a file size, {files} a number of files, {tables} a number of tables.
+#: includes/Admin/dbm-admin.php:258
+msgid "Made {date} · {size} · {files} files · {tables} tables"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:259
+msgid "Could not verify the upload"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:260
+msgid "Upload failed"
+msgstr ""
+
+#. translators: {done}/{total} are byte sizes.
+#: includes/Admin/dbm-admin.php:262
+msgid "Uploading {done} of {total}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:263
+msgid "Upload failed (network)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:264
+msgid "Could not start upload (network)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:265
+msgid "Conversion failed"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:266
+msgid "Converted + verified"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:267
+msgid "The backup is now in the verified format and can be restored."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:268
+msgid "Conversion verification failed"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:269
+msgid "Conversion failed (network)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:270
+msgid "Backup of"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:271
+msgid "Restoring onto"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:272
+msgid "Backup date"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:273
+msgid "Format"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:274
+msgid "Contents"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:275
+msgid "Encryption"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:276
+msgid "Exclusions"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:277
+msgid "Temporary maintenance"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:278
+msgid "Data of the whole network"
+msgstr ""
+
+#. translators: {files} and {tables} are counts.
+#: includes/Admin/dbm-admin.php:280
+msgid "{files} files · {tables} tables"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:281
+msgid "not encrypted"
+msgstr ""
+
+#. translators: {n} is a number of files.
+#: includes/Admin/dbm-admin.php:283
+msgid "{n} files were skipped at backup time"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:284
+#: includes/Admin/dbm-screen-points.php:119
+msgid "none"
+msgstr ""
+
+#. translators: {n} is a number of database views.
+#: includes/Admin/dbm-admin.php:286
+msgid "{n} database views excluded"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:287
+msgid "Working… (reconnecting; the restore continues server-side)"
+msgstr ""
+
+#. translators: {s} is a number of seconds.
+#: includes/Admin/dbm-admin.php:289
+msgid "last heartbeat {s}s ago"
+msgstr ""
+
+#. translators: {s} is a number of seconds.
+#: includes/Admin/dbm-admin.php:291
+msgid "elapsed {s}s"
+msgstr ""
+
+#. translators: {phase} is the restore phase name.
+#: includes/Admin/dbm-admin.php:293
+msgid "Phase: {phase}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:294
+msgid "cancellable now (nothing live has changed yet)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:295
+msgid "cannot be cancelled in this phase"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:296
+msgid "Restore complete. This site now matches the backup. You may need to log in again."
+msgstr ""
+
+#. translators: {error} is the error message.
+#: includes/Admin/dbm-admin.php:298
+msgid "Reverted: {error}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:299
+msgid "the restore was rolled back; your previous site is back."
+msgstr ""
+
+#. translators: {error} is the error message.
+#: includes/Admin/dbm-admin.php:301
+msgid "Stopped safely: {error}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:302
+msgid "Your site is unchanged."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:303
+msgid "Cancelled. Your site is unchanged."
+msgstr ""
+
+#. translators: {error} is the reason the restore stopped.
+#: includes/Admin/dbm-admin.php:305
+msgid "Stopped, needs a look: {error}"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:306
+msgid "Nothing was changed."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:307
+msgid "Restore starting (safety snapshots verified)…"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:308
+msgid "Could not start (network). Nothing was changed."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:309
+msgid "Could not reach the server. Reload this page to see whether the restore is running."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:322
+#: includes/Admin/dbm-admin.php:330
+msgid "Full Backups"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:323
+#: includes/Admin/dbm-admin.php:331
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:327
+msgid "Overview"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:328
+#: includes/Admin/dbm-screen-update-guard.php:65
+msgid "Update Guard"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:329
+msgid "Restore Points"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:525
+msgid "The recovery file could not be removed: it is still present in wp-content/mu-plugins. Check the folder permissions and delete it by hand if needed."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:560
+msgid "Backup & Recovery is for super admins of this network."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:577
+msgid "A database query failed during this action. The result is not trusted and nothing more was changed: reload the page and check the current state before trying again."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:588
+msgid "Recovery mode is active. Backup and Update Guard operations are paused."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:593
+#: includes/Admin/dbm-screen-settings.php:279
+msgid "Resume Now"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:602
+msgid "Backups and restores are on hold: this database holds tables that look like another WordPress site, and you have not said whose they are."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:603
+msgid "Decide In Settings"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:614
+#: includes/Admin/dbm-screen-network.php:100
+#: includes/Admin/dbm-screen-network.php:163
+msgid "Backup & Recovery"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:617
+msgid "Report a bug"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:622
+msgid "Backup & Recovery sections"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:674
+msgid "A database query failed while this page was built, so what it shows may be incomplete or stale. Reload the page; if it keeps happening, check the database with your host."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:687
+msgid "There is no guarded update to undo."
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: version before, 3: version after, 4: how long ago
+#: includes/Admin/dbm-admin.php:691
+#, php-format
+msgid "Undo the update of %1$s (%3$s back to %2$s, updated %4$s)? Its files and the covered database tables (posts, options, post meta) return to the moment before that update; anything changed in them since is lost. A safety snapshot is taken first."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:732
+msgid "The backup storage folder is not writable on this host, so restore points cannot be created. Fix its permissions, or point DEVDBACK_STORAGE_PATH in wp-config.php at a writable folder."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:736
+msgid "This is the main site of a multisite network. A backup made here holds either this site alone or the whole network, your choice. Update Guard and restore points work for the whole network from this screen, because plugins and themes are shared by every site."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:737
+msgid "This is one site of a multisite network. A backup made here holds this site alone: its own database tables and its uploads. The other sites, the shared plugins and themes and the user accounts are never touched by a restore here. Update Guard and restore points belong to the whole network: they are on the main site's screen."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:744
+msgid "HIGH RISK: the backup storage folder is directly readable over HTTP on this host. Creating backups is blocked. Move storage outside the web root with the DEVDBACK_STORAGE_PATH constant, or acknowledge the risk in Settings."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:762
+msgid "Save Settings"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:764
+msgid "Saved."
+msgstr ""
+
+#. translators: %d is the number of settings changed but not yet saved.
+#: includes/Admin/dbm-admin.php:766
+msgid "1 change not saved"
+msgstr ""
+
+#. translators: %d is the number of settings changed but not yet saved.
+#: includes/Admin/dbm-admin.php:766
+#, php-format
+msgid "%d changes not saved"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:818
+msgid "Enable"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:841
+msgid "Restore this point?"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:846
+msgid "This restore point is over 30 days old. Anything changed since then in the covered area will be lost."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:849
+msgid "Will be replaced"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:850
+msgid "NOT touched"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:850
+msgid "Your user accounts and wp-config.php (unless you tick the advanced box below)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:852
+msgid "Create a restore point of the current state first (recommended)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:853
+msgid "I understand changes since this point will be lost."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:855
+#: includes/Admin/dbm-admin.php:910
+msgid "Advanced (rarely needed)"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:856
+msgid "Also restore user accounts (can cause lockout, leave off unless you know why)."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:860
+#: includes/Admin/dbm-admin.php:915
+#: includes/Admin/dbm-admin.php:939
+#: includes/Admin/dbm-screen-backups.php:64
+#: includes/Admin/dbm-screen-backups.php:146
+#: includes/Admin/dbm-screen-backups.php:171
+#: includes/Admin/dbm-screen-settings.php:329
+msgid "Cancel"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:893
+msgid "Replace this entire site?"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:897
+msgid "This replaces the database and all wp-content files with the backup. A verified rollback snapshot is taken first, but treat this as replacing the site."
+msgstr ""
+
+#. translators: %s: this site's hostname
+#: includes/Admin/dbm-admin.php:904
+#, php-format
+msgid "Type this site's hostname (%s) to confirm it will be replaced:"
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:908
+msgid "I understand this site will be replaced by the backup."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:911
+msgid "Also restore the user accounts from the backup, for moving a site here. Their passwords come back too, accounts made since are removed, and you may have to log in with a password from the backup. This applies to a backup of this same site only: a backup made on another site never replaces the accounts here, its users are matched to them or added."
+msgstr ""
+
+#: includes/Admin/dbm-admin.php:917
+msgid "Restore this site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:23
+#: includes/Admin/dbm-screen-backups.php:42
+msgid "Back Up This Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:23
+msgid "Back Up Your Whole Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:25
+msgid "One click saves this site's own database tables and its uploads into a single verified file. Download it to restore this site later or to move it somewhere else: onto another site of a network, or onto a single WordPress site. Every backup is checksum-verified end-to-end before it is listed below."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:26
+msgid "One click saves the database and all your files into a single verified file. Download it to restore your site later or move it somewhere new. Every backup is checksum-verified end-to-end before it is listed below."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:38
+msgid "Back Up The Whole Network saves every site, the user accounts, and all plugins, themes and uploads of the network in one file. Restore it here to bring the whole network back."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:42
+#: includes/Admin/dbm-screen-overview.php:144
+#: includes/Admin/dbm-screen-overview.php:169
+msgid "Create Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:44
+msgid "Back Up The Whole Network"
+msgstr ""
+
+#. translators: 1: free space 2: total space
+#: includes/Admin/dbm-screen-backups.php:49
+#, php-format
+msgid "%1$s free of %2$s on this server"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:71
+msgid "Your Backups"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:71
+msgid "Restore Drill proves a backup is restorable (full validation + trial database import + trial file extraction) without touching your live site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:74
+msgid "No backups yet. Click \"Create Backup\" to make your first one."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:79
+#: includes/Admin/dbm-screen-network.php:217
+#: includes/Admin/dbm-screen-points.php:65
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:80
+#: includes/Admin/dbm-screen-backups.php:106
+msgid "Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:81
+#: includes/Admin/dbm-screen-backups.php:107
+#: includes/Admin/dbm-screen-network.php:290
+#: includes/Admin/dbm-screen-network.php:337
+#: includes/Admin/dbm-screen-points.php:67
+msgid "Size"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:82
+#: includes/Admin/dbm-screen-backups.php:108
+#: includes/Admin/dbm-screen-network.php:218
+#: includes/Admin/dbm-screen-points.php:68
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:91
+msgid "Restore drill running…"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:99
+msgid "Backups Of The Whole Network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:100
+msgid "These backups of the whole network are kept on the main site. This site's own part of one, its database tables and its uploads, can be put back here without touching any other site, the user accounts, or the plugins and themes. The site must still have the address it had when the backup was made."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:116
+msgid "Whole network backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:119
+msgid "Restore This Site Only"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:131
+msgid "Upload A Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:132
+#: includes/Admin/dbm-screen-backups.php:134
+msgid "Choose a backup file or drop it here"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:135
+msgid "The .ddbak file you downloaded from a backup. Uploads resume-check every chunk."
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:153
+msgid "Restore This Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:154
+msgid "Convert To Verified Format"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:155
+msgid "Discard Upload"
+msgstr ""
+
+#: includes/Admin/dbm-screen-backups.php:162
+msgid "Restore In Progress"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:46
+msgid "The backup was moved. It is now in the list of backups of the site you chose."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:100
+msgid "The sites of this network could not be read from the database just now, so nothing can be said about their backups. Reload the page."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:137
+#: includes/Admin/dbm-screen-overview.php:115
+#: includes/Admin/dbm-screen-settings.php:101
+msgid "Daily"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:137
+#: includes/Admin/dbm-screen-overview.php:116
+#: includes/Admin/dbm-screen-settings.php:102
+msgid "Weekly"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:137
+#: includes/Admin/dbm-screen-overview.php:117
+#: includes/Admin/dbm-screen-settings.php:103
+msgid "Monthly"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:139
+msgid "Backed Up"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:140
+msgid "Backing Up Now"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:141
+msgid "No Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:142
+msgid "Last Backup Failed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:143
+msgid "Backup Overdue"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:144
+msgid "Restore Waits For You"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:145
+msgid "Not Checked Lately"
+msgstr ""
+
+#. translators: %s: a time span such as "3 hours"
+#: includes/Admin/dbm-screen-network.php:149
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:170
+msgid "Whole Network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:171
+msgid "A whole-network backup saves every site, the user accounts, and all plugins, themes and uploads of this network in one file. It is made and restored on the main site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:174
+msgid "Open The Main Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:179
+msgid "The backup records of the sites could not be read from the database just now, so this page cannot say which sites are backed up. Reload the page."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:183
+msgid "Sites Of This Network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:184
+msgid "Each site is backed up and restored on its own screen: only that site's database tables and uploads are saved and restored, and the other sites are never touched. A backup of the whole network also counts for every site it holds."
+msgstr ""
+
+#. translators: 1: number of sites that need attention 2: number of sites
+#: includes/Admin/dbm-screen-network.php:189
+#, php-format
+msgid "%1$d of %2$d site needs attention."
+msgid_plural "%1$d of %2$d sites need attention."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of sites
+#: includes/Admin/dbm-screen-network.php:191
+#, php-format
+msgid "The %d site has a backup that can be used."
+msgid_plural "All %d sites have a backup that can be used."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/dbm-screen-network.php:195
+msgid "All Sites"
+msgstr ""
+
+#. translators: %d: number of sites that need attention
+#: includes/Admin/dbm-screen-network.php:198
+#, php-format
+msgid "Attention Needed (%d)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:202
+msgid "Find a site by its address"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:203
+msgid "Site address"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:204
+msgid "Find"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:208
+msgid "Sites of this network and their backups"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:212
+msgid "Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:213
+msgid "Own Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:214
+msgid "Network Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:215
+#: includes/Admin/dbm-screen-overview.php:202
+msgid "Schedule"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:216
+msgid "Storage"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:223
+msgid "No site needs attention."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:223
+msgid "No site matches."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:234
+msgid "(main site)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:238
+#: includes/Admin/dbm-screen-network.php:246
+#: includes/Admin/dbm-screen-network.php:251
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of backups in the list of a site
+#: includes/Admin/dbm-screen-network.php:241
+#, php-format
+msgid "%d in its list"
+msgid_plural "%d in its list"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of backups
+#: includes/Admin/dbm-screen-network.php:244
+#, php-format
+msgid "%d of them does not say which network it was made on, so it is not counted"
+msgid_plural "%d of them do not say which network they were made on, so they are not counted"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/dbm-screen-network.php:248
+#: includes/Admin/dbm-screen-overview.php:114
+#: includes/Admin/dbm-screen-settings.php:100
+msgid "Off"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:249
+msgid "with the whole network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:256
+msgid "Backup & Recovery was never opened on this site."
+msgstr ""
+
+#. translators: %s: a time span such as "3 hours"
+#: includes/Admin/dbm-screen-network.php:259
+#, php-format
+msgid "Checked %s ago"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:263
+msgid "Open"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:271
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page 2: number of pages
+#: includes/Admin/dbm-screen-network.php:272
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: 1: current page 2: number of pages
+#: includes/Admin/dbm-screen-network.php:273
+msgid "Next"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:277
+msgid "A site needs attention when it has no backup that can be used, when its last backup failed, when its schedule is more than a day late, when a restore there waits for your decision, or when it has not reported for three days. Each site reports when something changes there and twice a day."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:282
+msgid "Storage Of This Network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:283
+msgid "Everything this plugin keeps for all sites, in one storage folder. Each file is counted once. Nothing is removed from this page."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:285
+msgid "Storage of this network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:289
+msgid "What"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:294
+msgid "Backups of single sites"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:295
+msgid "Backups of the whole network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:296
+msgid "Restore points"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:297
+msgid "Copies kept until a restore is decided"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:297
+msgid "Never removed to save space: they are the way back."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:298
+msgid "Other files (work in progress, recovery tools)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:299
+msgid "Backups of sites that no longer exist"
+msgstr ""
+
+#. translators: %d: number of backup files
+#: includes/Admin/dbm-screen-network.php:301
+#, php-format
+msgid "%d backup, listed below"
+msgid_plural "%d backups, listed below"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/dbm-screen-network.php:302
+msgid "Total in the storage folder"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:303
+msgid "Free on the disk of the storage folder"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:303
+msgid "What the server reports for that disk. A hosting plan can allow less."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:303
+msgid "Cannot be measured on this server"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:304
+msgid "Database tables kept by restores"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:304
+msgid "An estimate from the database. These are in the database, not in the storage folder, and are not in the total."
+msgstr ""
+
+#. translators: %s: a time span such as "3 hours"
+#: includes/Admin/dbm-screen-network.php:312
+#, php-format
+msgid "Backup sizes come from each site's list. Folders are measured by each site twice a day; the oldest measurement is %s old."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:313
+msgid "Backup sizes come from each site's list. Folders are measured by each site twice a day; none has been measured yet."
+msgstr ""
+
+#. translators: %d: number of sites
+#: includes/Admin/dbm-screen-network.php:316
+#, php-format
+msgid "%d site has not been measured yet."
+msgid_plural "%d sites have not been measured yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/dbm-screen-network.php:328
+msgid "Backups Of Sites That No Longer Exist"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:329
+msgid "These backups were kept when their site was removed from the network. Move one to a site of the network: it then appears in that site's list of backups, where you can download it or restore it. A backup moved this way is not removed by the Keep Last rule."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:335
+msgid "Backup Of"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:336
+msgid "Made"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:338
+msgid "Move To"
+msgstr ""
+
+#. translators: %d: the number a site had on this network
+#: includes/Admin/dbm-screen-network.php:345
+#, php-format
+msgid "Site %d"
+msgstr ""
+
+#. translators: %d: the number a site had on this network
+#: includes/Admin/dbm-screen-network.php:346
+msgid "This file cannot be read as a backup."
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:357
+msgid "Site to move this backup to"
+msgstr ""
+
+#: includes/Admin/dbm-screen-network.php:363
+msgid "Move"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Admin/dbm-screen-overview.php:50
+#, php-format
+msgid "%d min"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/Admin/dbm-screen-overview.php:56
+#, php-format
+msgid "%1$dh %2$d min"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/Admin/dbm-screen-overview.php:56
+#, php-format
+msgid "%dh"
+msgstr ""
+
+#. translators: 1: days, 2: hours
+#: includes/Admin/dbm-screen-overview.php:62
+#, php-format
+msgid "%1$dd %2$dh"
+msgstr ""
+
+#. translators: %d: days
+#: includes/Admin/dbm-screen-overview.php:65
+#, php-format
+msgid "%d d"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:103
+msgid "No backup yet"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:103
+msgid "No Backup Yet"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:105
+msgid "Protected: a recent backup and a schedule"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:105
+msgid "Your Site Is Protected"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:107
+msgid "Needs attention: the last backup is getting old or no schedule is set"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:107
+msgid "Backups Need Attention"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:109
+msgid "At risk: the last backup is old and no schedule is set"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:109
+msgid "Your Site Is At Risk"
+msgstr ""
+
+#. translators: 1: phase name 2: percent
+#: includes/Admin/dbm-screen-overview.php:126
+#, php-format
+msgid "Full backup running (%1$s, %2$d%%)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:131
+msgid "A full restore stopped and needs a look: open Full Backups to keep it or roll it back."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:133
+msgid "Full restore running"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:140
+msgid "Backup storage is web-readable on this host. Move it outside the web root (DEVDBACK_STORAGE_PATH) or acknowledge the risk in Settings."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:140
+msgid "Open Settings"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:142
+msgid "Turn on Update Guard: run the 30-second preflight so every plugin/theme update becomes reversible."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:142
+msgid "Set Up Update Guard"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:144
+msgid "Create your first full-site backup and download it somewhere safe."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:146
+msgid "Run a Restore Drill to check that your backup can be restored, without touching the live site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:146
+msgid "Run A Drill"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:148
+msgid "Turn on scheduled backups so protection does not depend on remembering."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:148
+msgid "Schedule Backups"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:150
+msgid "Optional: install the emergency recovery file so the no-login rescue link works even when a broken plugin or theme locks you out of the dashboard."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:150
+msgid "Review In Settings"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:157
+msgid "Operation in progress:"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:167
+msgid "Full Backups are complete, verified archives of your database and wp-content that you can download, restore or move to a new site. Update Guard adds a small Restore Point before every plugin or theme update and rolls back automatically when an update breaks the site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:170
+msgid "Restore Or Migrate"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:171
+msgid "Create Restore Point"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: how long ago
+#: includes/Admin/dbm-screen-overview.php:173
+#, php-format
+msgid "Undo the update of %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: how long ago
+#: includes/Admin/dbm-screen-overview.php:173
+#: includes/Admin/dbm-screen-update-guard.php:115
+msgid "Undo Last Change"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:180
+msgid "Backups Stored"
+msgstr ""
+
+#. translators: %d: restore point count
+#: includes/Admin/dbm-screen-overview.php:182
+#, php-format
+msgid "%d restore point"
+msgid_plural "%d restore points"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/dbm-screen-overview.php:185
+msgid "Never"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:185
+msgid "Last Backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:189
+msgid "Create your first backup"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:192
+msgid "Total Size"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:194
+msgid "Disk space is low on this server"
+msgstr ""
+
+#. translators: %s: free disk space
+#: includes/Admin/dbm-screen-overview.php:197
+#, php-format
+msgid "%s free on this server"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:199
+msgid "Backups and restore points on this server"
+msgstr ""
+
+#. translators: %s: human time diff
+#: includes/Admin/dbm-screen-overview.php:205
+#, php-format
+msgid "Next backup in %s"
+msgstr ""
+
+#. translators: %s: quiet hour, e.g. 03:00
+#: includes/Admin/dbm-screen-overview.php:209
+#, php-format
+msgid "Around %s site time"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:213
+msgid "Turn on in Settings"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:221
+msgid "Recommended Next Step:"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:225
+msgid "Backup Confidence"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:231
+msgid "Update Guard is on (every plugin and theme update gets a restore point)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:232
+msgid "Storage protected from direct web access"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:233
+msgid "Archive checksums valid (every backup is fully re-verified before it is listed)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:234
+msgid "Restore tested (Restore Drill passed)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:235
+msgid "Emergency recovery method installed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:236
+msgid "A backup from the last 7 days exists"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:237
+msgid "WP-Cron is running (DISABLE_WP_CRON is set: a server cron must hit wp-cron.php)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:237
+msgid "WP-Cron is running (maintenance and scheduled backups depend on it)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:238
+msgid "Off-site copy: reserved for a future DevDome service (your backups stay on this server today)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:244
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:244
+msgid "Not yet"
+msgstr ""
+
+#: includes/Admin/dbm-screen-overview.php:244
+msgid "n/a"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:21
+#: includes/Admin/dbm-screen-update-guard.php:42
+#: includes/Admin/dbm-screen-update-guard.php:150
+msgid "Verified"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:22
+msgid "Confirmed By You"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:24
+msgid "Incomplete"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:25
+msgid "Unavailable"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:26
+msgid "Corrupt"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:40
+msgid "This is a multisite network. Plugins and themes are shared by every site, so a restore point here holds the settings, posts and pages of every site of the network. Restoring one puts all of them back to that moment, on every site. For one site alone use that site's own backups."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:44
+#: includes/Admin/dbm-screen-settings.php:53
+msgid "Done."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:48
+msgid "Your Restore Points"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:48
+msgid "Restore Points are the small pre-change snapshots Update Guard rolls back to: the directory being updated plus the covered database tables. Full Backups are the whole-site archives."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:50
+msgid "All"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:51
+msgid "Updates"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:52
+msgid "Manual"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:53
+msgid "Full snapshot"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:54
+msgid "Scanner fix"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:55
+msgid "Source"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:59
+msgid "No restore points yet. One is created automatically before each update, or use \"Create Restore Point\" on the Overview tab."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:66
+msgid "Restore Point"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:81
+#: includes/Admin/dbm-screen-settings.php:304
+#: includes/Admin/dbm-screen-update-guard.php:166
+msgid "ago"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:88
+msgid "Restore point"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:93
+msgid "Details"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:105
+msgid "Forget"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:114
+msgid "This point is incomplete (a row or file could not be captured) and is not safe to restore."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:114
+msgid "This point failed an integrity check and is not safe to restore."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:117
+msgid "Protected: this is your most-recent verified point (or a pending pre-change point), so it is never auto-deleted."
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:119
+msgid "Covered database tables:"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:120
+msgid "Files captured:"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:136
+msgid "points"
+msgstr ""
+
+#: includes/Admin/dbm-screen-points.php:137
+msgid "on disk"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:35
+msgid "The emergency link was NOT regenerated: the old token file could not be replaced, so the previous link still works. Check the backup storage folder permissions."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:37
+msgid "Your \"Help improve DevDome\" choice was NOT saved: the stored value does not match what you chose. Your other settings were saved. Reload the page and check the box before trying again."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:39
+msgid "Your \"Delete Data On Uninstall\" choice was NOT saved: the stored value does not match what you chose. Your other settings were saved. Reload the page and check the row before trying again."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:41
+msgid "The old emergency link no longer works. A new one is not shown: the backup storage folder is open to the web, and the link would be readable there. Protect or move the storage folder first."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:43
+msgid "New emergency link generated."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:45
+msgid "The logs were NOT deleted: the stored log still holds its entries after the write. Reload the page and try again; if it keeps happening, check the database with your host."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:47
+msgid "All logs deleted."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:49
+msgid "Nothing was deleted: the confirmation word did not match."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:59
+msgid "DevDome Account"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:63
+msgid "Connect this site to your DevDome account"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:64
+msgid "Connect sends your domain, site token, active DevDome plugins and software versions to analytics.devdome.com and api.devdome.com. After that Backup & Migration itself sends only a short note to the DevDome uptime monitor while Update Guard runs an update (so its alerts stay quiet), and usage reports if you tick Help Improve DevDome below: your backups, restore points and restores stay on this server. See the readme's External services section for details."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:64
+#: includes/Admin/dbm-screen-settings.php:86
+msgid "Privacy Policy"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:64
+#: includes/Admin/dbm-screen-settings.php:86
+msgid "Terms of Service"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:71
+msgid "Connect your DevDome account"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:73
+msgid "Opens devdome.com to sign in, then links this site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:82
+msgid "Retention And Schedule"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:86
+msgid "Help Improve DevDome"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:86
+msgid "Send one anonymous usage report after each backup, restore point, restore or restore drill finishes, and when a guarded update fails."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:86
+msgid "Send"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:89
+msgid "Keep Last"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:92
+msgid "Restore points and full backups to keep, 1 to 50."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:92
+msgid "Your most recent verified point, any pending pre-change point and your newest backup are never auto-deleted, whatever the number."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:96
+msgid "Scheduled Backups"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:104
+msgid "Backup schedule"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:105
+msgid "around"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:112
+msgid "Quiet hour"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:115
+msgid "This Site Only"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:116
+msgid "The Whole Network"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:117
+msgid "What the schedule backs up"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:120
+msgid "How often a full backup runs and the hour it starts, in the site time zone."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:120
+msgid "A scheduled backup skips automatically while another operation is running and retries on the next pass."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:123
+msgid "Delete Data On Uninstall"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:123
+msgid "Deleting the plugin also deletes settings, the activity log, restore points and every backup file."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:123
+msgid "Off by default because backups are assets. Deactivating never deletes anything; only deleting the plugin with this on does."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:127
+msgid "Your previous acknowledgment has expired, so backups are blocked again. Accepting the risk lasts 90 days: the exposure is worth reviewing rather than accepting once and forgetting."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:129
+msgid "This site has moved to a different server since you accepted the risk, so the acknowledgment no longer applies and backups are blocked. Storage is readable over HTTP here too."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:131
+msgid "The safer fix: define DEVDBACK_STORAGE_PATH in wp-config.php pointing OUTSIDE the web root, then re-run the storage test below."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:132
+msgid "While storage is exposed, the no-login emergency recovery link is withheld: its token file would be downloadable by anyone who found it."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:133
+msgid "Exposed Storage Acknowledgment"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:133
+msgid "I understand the backup folder is directly readable over HTTP on this host, and I accept that risk."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:133
+msgid "Accept"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:143
+msgid "Backup Storage"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:146
+msgid "Location"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:148
+msgid "Randomized folder name + Apache/IIS deny rules."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:148
+msgid "To store backups OUTSIDE the public web root (recommended), define DEVDBACK_STORAGE_PATH in wp-config.php or use the devdback_storage_path filter."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:149
+msgid "Direct-Access Test"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:153
+msgid "Protected"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:155
+msgid "EXPOSED"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:157
+msgid "Inconclusive (loopback blocked)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:159
+msgid "Not tested yet"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:169
+msgid "Emergency Recovery"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:169
+msgid "The must-use file does nothing unless the recovery link is opened. Its complete source ships inside this plugin (includes/mu/devdback-emergency.php), and you can remove it here or by deleting the file."
+msgstr ""
+
+#. translators: %s: mu-plugin path
+#: includes/Admin/dbm-screen-settings.php:173
+#, php-format
+msgid "Optional: a small must-use plugin installed at %s makes the no-login recovery link below work even when a broken plugin or theme stops WordPress before the login screen. It needs the database server to answer."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:179
+msgid "Installed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:181
+msgid "Remove Recovery File"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:183
+msgid "Installed (older version)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:185
+msgid "Update Recovery File"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:187
+msgid "Blocked: a different file occupies the install path"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:189
+#: includes/Admin/dbm-screen-update-guard.php:40
+#: includes/Admin/dbm-screen-update-guard.php:152
+msgid "Not installed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:191
+msgid "Install Emergency Recovery"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:195
+msgid "The no-login recovery link is unavailable: backup storage is readable over HTTP on this host, so the token file would be downloadable by anyone who found it. Recovery mode is still available from this screen while you are signed in. Move storage outside the web root (DEVDBACK_STORAGE_PATH) to restore the link."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:197
+msgid "The no-login link (works only while the recovery file is installed; without it, recovery mode is still available from this screen): it pauses Backup operations for 30 minutes and can cancel an interrupted restore. Treat it like a password."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:198
+msgid "Emergency recovery link"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:202
+msgid "Regenerate the emergency token? The old link will stop working."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:205
+msgid "Regenerate Token"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:226
+msgid "Tables That Look Like Another WordPress Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:228
+msgid "This database holds tables under a longer table prefix that look like a second WordPress site. The plugin cannot tell whether they are part of this site (some plugins name their tables this way) or belong to another site that shares the database. Say which it is. Until you do, no backup, restore point, restore or move is started."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:229
+msgid "Part Of This Site: these tables are backed up with the site, a restore can replace them, and a move of a whole network onto this one removes them. Another Site: this plugin never copies, replaces or removes them."
+msgstr ""
+
+#. translators: %s: a database table prefix, for example wp_two_
+#: includes/Admin/dbm-screen-settings.php:243
+#, php-format
+msgid "Table prefix %s"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:247
+msgid "Part of this site: backed up with it; a restore can replace these tables and a move of a whole network removes them."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:249
+msgid "Another site: never copied into a backup, never replaced, never removed."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:251
+msgid "Not decided yet: backups and restores are on hold."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:256
+msgid "Part Of This Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:257
+msgid "Another Site"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:262
+msgid "This is decided on the main site of the network, for the whole network."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:268
+msgid "Recovery Mode (Safe Mode)"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:270
+msgid "Pause all Backup and Update Guard operations for 30 minutes so you can investigate safely."
+msgstr ""
+
+#. translators: %d: minutes remaining
+#: includes/Admin/dbm-screen-settings.php:276
+#, php-format
+msgid "Recovery mode is active for about %d more minutes."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:282
+msgid "Pause Guard 30 Min"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:289
+msgid "Activity Log"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:291
+msgid "No activity logged yet."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:297
+#: includes/Admin/dbm-screen-update-guard.php:144
+msgid "When"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:297
+msgid "Event"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:316
+#: includes/Admin/dbm-screen-settings.php:322
+#: includes/Admin/dbm-screen-settings.php:328
+msgid "Delete All Logs"
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:321
+msgid "This deletes every activity log entry on this site. Deletion is permanent and cannot be undone."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:324
+msgid "This permanently deletes every activity log entry. It cannot be undone."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:325
+msgid "Type <strong>DELETE</strong> to confirm."
+msgstr ""
+
+#: includes/Admin/dbm-screen-settings.php:326
+msgid "Type DELETE to confirm"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:21
+msgid "No guarded updates yet"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:21
+msgid "Update Guard will protect your next plugin or theme update."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:23
+#: includes/Admin/dbm-screen-update-guard.php:153
+msgid "Rolled back"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:23
+msgid "The last update broke the site and was automatically rolled back. The rollback was verified: your site is back to the previous version."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:26
+#: includes/Admin/dbm-screen-update-guard.php:28
+#: includes/Admin/dbm-screen-update-guard.php:30
+msgid "Needs attention"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:26
+msgid "A broken update was rolled back, but the rollback could not be confirmed. Check the site yourself before trusting it. Nothing was deleted."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:28
+msgid "A broken update could not be rolled back automatically. Your database was left untouched. Check the site and restore the point by hand from Restore Points."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:30
+msgid "A broken update was NOT rolled back automatically: its restore point could not be applied unattended. Check the site and restore the point by hand from Restore Points if needed."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:32
+msgid "Could not verify"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:32
+msgid "The last update could not be verified on this host. Load your site and confirm it works, or roll back."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:34
+msgid "Last guarded update was aborted"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:34
+msgid "The last update was stopped before it ran because a restore point could not be created. Nothing was changed. Free up disk space or fix the storage issue, then update again."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:36
+#: includes/Admin/dbm-screen-update-guard.php:154
+msgid "Undone"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:36
+msgid "The last update was undone with Undo Last Change."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:38
+msgid "Confirmed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:38
+msgid "You confirmed that the site works after the last update. It could not be checked automatically."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:40
+msgid "The last update was not installed, so there was nothing to verify. Its restore point was kept."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:42
+msgid "Your last update loaded OK with no new fatals detected."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:50
+msgid "This is a multisite network, and Update Guard works for the whole network from here. Before a plugin or theme update it loads the sites where that plugin or theme is active, and loads them again after the update. On a very large or slow network not every site fits into the few seconds before an update; the result then says how many were not checked. If a site that worked before answers with an error after it, the update is rolled back for the whole network. The restore point holds the plugin or theme folder and the settings, posts and pages of every site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:53
+msgid "Nothing was changed: that update had already been decided, or it is no longer waiting for a choice."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:56
+msgid "Nothing was rolled back: another operation (a backup, drill or restore) is running. Try Roll Back again when it finishes."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:62
+#: includes/Admin/dbm-screen-update-guard.php:75
+msgid "Guard Every Update"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:62
+#: includes/Admin/dbm-screen-update-guard.php:75
+msgid "Before every plugin or theme update (single, bulk, background-automatic or WP-CLI) Update Guard creates a restore point, lets the update run, verifies the site with a fresh uncached load, and automatically rolls back on a confirmed failure."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:65
+msgid "A restore point before every plugin and theme update; verify and auto-rollback after (recommended)."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:65
+msgid "If a restore point cannot be created (disk full, storage unwritable), the update is stopped to protect your site."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:65
+msgid "Guard"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:79
+msgid "One honest trade before enabling: if a restore point CANNOT be created (disk full, storage unwritable), the update is STOPPED to protect your site. The 30-second preflight below verifies storage, disk, database and loopback so that stop stays rare."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:88
+msgid "Last Update"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:97
+msgid "It Works"
+msgstr ""
+
+#. translators: 1: plugin or theme name, 2: version before, 3: version after, 4: how long ago
+#: includes/Admin/dbm-screen-update-guard.php:104
+#, php-format
+msgid "Undo Last Change puts %1$s back from %3$s to %2$s (updated %4$s), together with the posts, options and post meta of that moment."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:122
+msgid "What This Covers"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:125
+msgid "Covered"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:126
+msgid "Single, bulk, background-automatic and WP-CLI updates of plugins/themes: the directory being updated, plus your posts, options and post meta (and, best-effort, the updating plugin's own custom tables when detectable)."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:127
+msgid "NOT Covered"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:128
+msgid "Updates of WordPress itself (core), updates of DevDome Backup & Migration ITSELF (a tool cannot safely roll back its own running code), single-file plugins (a plugin that is one file with no folder of its own), custom plugin tables that can't be auto-detected, and media uploads. wp-config.php is captured as a redacted reference only and never auto-restored."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:129
+msgid "Verification"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:130
+msgid "A one-time verification endpoint proves a fresh WordPress boot with active plugins (cache-proof), plus the front page, wp-admin and the error log. It cannot test checkout, forms, JavaScript or logged-in-only pages. When nothing can be verified, the result is honestly \"could not verify\", never a silent green."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:136
+msgid "Recent Guarded Updates"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:138
+msgid "No guarded updates yet."
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:144
+msgid "Item"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:144
+msgid "Version"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:144
+msgid "Result"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:151
+msgid "Confirmed by you"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:155
+msgid "Rollback unconfirmed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:156
+msgid "Rollback refused"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:157
+msgid "Rollback failed"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:158
+msgid "Inconclusive"
+msgstr ""
+
+#: includes/Admin/dbm-screen-update-guard.php:178
+msgid "Honest note: this is a recovery tool, not a guarantee. Test major updates on staging when you can. Restore points make most updates safely reversible; they cannot fix damage another plugin caused outside the covered area."
+msgstr ""
+
+#: includes/class-devdome-suite-updater.php:244
+msgid "This update was refused: the update manifest could not be read or no longer names this package, so it cannot be verified before installing."
+msgstr ""
+
+#: includes/class-devdome-suite-updater.php:251
+msgid "This update was refused: the update server did not publish a checksum for the package, so it cannot be verified before installing."
+msgstr ""
+
+#: includes/class-devdome-suite-updater.php:267
+msgid "The downloaded update package did not match its published checksum, so it was not installed."
+msgstr ""
+
+#: includes/dbm-export.php:141
+msgid "The state of the backup could not be read just now, so it was not cancelled. Try again."
+msgstr ""
+
+#: includes/dbm-export.php:167
+msgid "The partial backup files could not be deleted (the server refused), so the backup was not cancelled. Check the storage folder permissions and try again."
+msgstr ""
+
+#: includes/dbm-import.php:663
+msgid "The uploaded file could not be deleted (the server refused). It is still stored; check the backup storage folder permissions."
+msgstr ""
+
+#: includes/dbm-import.php:671
+msgid "The upload was deleted but its session record could not be removed; it expires on its own within 24 hours."
+msgstr ""
+
+#: includes/dbm-mu-loader.php:109
+msgid "The bundled recovery file is missing from the plugin."
+msgstr ""
+
+#: includes/dbm-mu-loader.php:117
+msgid "wp-content/mu-plugins is not writable on this host."
+msgstr ""
+
+#: includes/dbm-mu-loader.php:120
+msgid "A different file already exists at the install path: it was not overwritten."
+msgstr ""
+
+#: includes/dbm-mu-loader.php:124
+msgid "Could not copy the recovery file into mu-plugins."
+msgstr ""
+
+#: includes/dbm-rest.php:68
+#: includes/dbm-rest.php:89
+msgid "A value of this request has the wrong form."
+msgstr ""
+
+#: includes/dbm-rest.php:71
+#: includes/dbm-rest.php:443
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/dbm-rest.php:75
+#: includes/dbm-rest.php:109
+#: includes/dbm-rest.php:450
+msgid "Security check failed."
+msgstr ""
+
+#: includes/dbm-rest.php:226
+msgid "Missing decision."
+msgstr ""
+
+#: includes/dbm-rest.php:239
+#: includes/dbm-rest.php:242
+#: includes/dbm-rest.php:277
+#: includes/dbm-rest.php:511
+#: includes/dbm-rest.php:568
+msgid "Backup not found."
+msgstr ""
+
+#: includes/dbm-rest.php:254
+msgid "Backup file not found."
+msgstr ""
+
+#: includes/dbm-rest.php:315
+msgid "Update Guard could not be turned on: the setting could not be saved."
+msgstr ""
+
+#: includes/dbm-rest.php:363
+msgid "A full restore needs the site hostname typed exactly to confirm it."
+msgstr ""
+
+#: includes/dbm-rest.php:465
+msgid "That kind of backup cannot be made from this site."
+msgstr ""
+
+#: includes/dbm-rest.php:517
+#: includes/dbm-rest.php:524
+msgid "A restore or restore drill is running. Wait for it to finish before deleting backups."
+msgstr ""
+
+#: includes/dbm-rest.php:529
+#: includes/dbm-rest.php:538
+msgid "A restore is using this backup (on this site, or on another site of the network). Finish that restore, or decide Keep or Roll Back, before deleting it."
+msgstr ""
+
+#: includes/dbm-rest.php:534
+msgid "The backup file was deleted, but its line could not be taken out of the list of backups (the database did not accept the write). Delete it again to take the line away."
+msgstr ""
+
+#: includes/dbm-rest.php:540
+msgid "The backup file could not be deleted (the server refused, or another operation was starting in the same moment), so it stays listed. Try again; if it stays, check the storage folder permissions."
+msgstr ""
+
+#: includes/dbm-rest.php:573
+#: includes/dbm-rest.php:582
+msgid "Backup file not available."
+msgstr ""
+
+#: includes/dbm-rest.php:646
+#: includes/dbm-rest.php:670
+#: includes/dbm-rest.php:691
+#: includes/dbm-rest.php:711
+#: includes/dbm-rest.php:722
+msgid "Restore point not found."
+msgstr ""
+
+#: includes/dbm-rest.php:674
+msgid "This restore point is protected and cannot be deleted right now."
+msgstr ""
+
+#: includes/dbm-rest.php:677
+msgid "The restore point files could not be deleted (the server refused), so it stays listed. Check the storage folder permissions."
+msgstr ""
+
+#: includes/dbm-rest.php:688
+msgid "Missing id."
+msgstr ""
+
+#: includes/dbm-rest.php:695
+msgid "This restore point still exists on disk. Delete it instead of forgetting it."
+msgstr ""
+
+#: includes/dbm-rest.php:700
+msgid "The restore point could not be forgotten: the index could not be saved."
+msgstr ""
+
+#: includes/dbm-rest.php:726
+#: includes/dbm-rest.php:731
+msgid "Database dump not available."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:597
+#: includes/dbm-restore-archive.php:631
+msgid "This site is being restored and will be back in a minute."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:597
+msgid "Back in a moment"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:704
+msgid "Legacy-format backup: convert it to the verified format first."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:719
+msgid "a single site"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:720
+msgid "one site of a network"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:721
+msgid "a whole network"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:728
+msgid "Archive integrity (footer + manifest)"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:729
+msgid "Database tables can be placed on this site"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:730
+msgid "This backup fits this site"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:731
+msgid "Atomic database mode (grouped RENAME TABLE)"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:731
+msgid "unavailable: restore refused"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:732
+msgid "Atomic filesystem mode (staged directory swap)"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:732
+msgid "same-filesystem rename"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:733
+#: includes/dbm-update-guard.php:202
+msgid "Free disk space"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:733
+msgid "cannot measure"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:734
+msgid "Rollback snapshot (taken at start)"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:734
+msgid "the current database (checksum) and the code folders (number of files and their size), before anything changes"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:746
+msgid "Every site of the backup has an address on this network"
+msgstr ""
+
+#. translators: %d: number of sites
+#: includes/dbm-restore-archive.php:748
+#, php-format
+msgid "%d sites"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:762
+msgid "(out of a backup of the whole network)"
+msgstr ""
+
+#. translators: 1: number of tables, 2: their names
+#: includes/dbm-restore-archive.php:787
+#, php-format
+msgid "This backup of the main site also holds %1$d tables of plugins: %2$s. A plugin that keeps data of the whole network in such a table (the messages or groups of every site, for one) gets that data back as it was when the backup was made, for every site."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:791
+msgid "While the restore runs, the other plugins of this site are switched off and visitors see a short \"back in a moment\" notice instead of the pages (signed-in administrators see the site). It ends by itself when the restore is finished or cancelled."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6143
+msgid "Verifying the backup…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6144
+msgid "Preparing the database…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6145
+msgid "Rewriting site URLs…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6146
+msgid "Staging files…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6147
+msgid "Committing (cannot be cancelled)…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6148
+msgid "Checking the restored site…"
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6149
+msgid "Restore complete."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6150
+msgid "Reverted to your previous site."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6151
+msgid "Cancelled: your site is unchanged."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6152
+msgid "Restore stopped safely."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6153
+msgid "Stopped: needs a look."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6195
+msgid "This network was replaced by the network of the backup, with its user accounts: log in with an account of that network."
+msgstr ""
+
+#. translators: %d: number of sites
+#: includes/dbm-restore-archive.php:6205
+#, php-format
+msgid "%d site has a domain of its own, which was kept: point that domain at this server."
+msgid_plural "%d sites have a domain of their own, which was kept: point those domains at this server."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of setting names
+#: includes/dbm-restore-archive.php:6212
+#, php-format
+msgid "%d kind of user setting of another plugin is named after the old table prefix and was left as it is."
+msgid_plural "%d kinds of user settings of other plugins are named after the old table prefix and were left as they are."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of users matched to existing accounts 2: number of accounts created
+#: includes/dbm-restore-archive.php:6231
+#, php-format
+msgid "Users of this backup: %1$d matched to accounts that already exist here (same login or email; their passwords here are unchanged), %2$d created with the password they had on the backed-up site."
+msgstr ""
+
+#. translators: %d: number of users
+#: includes/dbm-restore-archive.php:6238
+#, php-format
+msgid "%d of them have another user number here than on the backed-up site: posts, comments and links were adjusted, data of other plugins that refers to a user by number was not."
+msgstr ""
+
+#. translators: %d: number of users
+#: includes/dbm-restore-archive.php:6245
+#, php-format
+msgid "%d of the matched accounts share only the login or only the email with a user of the backup, so they were NOT given that user's role on this site: look at them under Users and give the role yourself where it is the same person."
+msgstr ""
+
+#. translators: %d: number of posts
+#: includes/dbm-restore-archive.php:6252
+#, php-format
+msgid "%d posts had an author the backup holds no account for; they now belong to you."
+msgstr ""
+
+#: includes/dbm-restore-archive.php:6259
+msgid "Making these accounts and giving them their roles is not finished yet: it is tried again by itself by the next maintenance run (twice a day). Until then some posts name no author."
+msgstr ""
+
+#: includes/dbm-storage-guard.php:488
+msgid "This site has moved to a different server since you accepted the exposed-storage risk, and backup storage is readable over HTTP here too. Review the warning in Settings and accept it again, or move storage outside the web root (DEVDBACK_STORAGE_PATH)."
+msgstr ""
+
+#: includes/dbm-storage-guard.php:491
+msgid "Your acknowledgement of the exposed-storage risk has expired. Backup storage is still readable over HTTP on this host: accept the risk again in Settings, or move storage outside the web root (DEVDBACK_STORAGE_PATH)."
+msgstr ""
+
+#: includes/dbm-storage-guard.php:493
+msgid "Backup storage is directly readable over HTTP on this host, so creating backups is blocked: an archive contains your database, including every user account and password hash. Move storage outside the web root (DEVDBACK_STORAGE_PATH), or acknowledge the risk in Settings."
+msgstr ""
+
+#: includes/dbm-storage.php:812
+msgid "Recovery mode is active: resume from Settings."
+msgstr ""
+
+#: includes/dbm-update-guard.php:193
+msgid "Backup storage writable"
+msgstr ""
+
+#: includes/dbm-update-guard.php:195
+msgid "wp-content is not writable: restore points cannot be created."
+msgstr ""
+
+#: includes/dbm-update-guard.php:200
+msgid "Free disk space measurable"
+msgstr ""
+
+#: includes/dbm-update-guard.php:200
+msgid "disk_free_space() is disabled on this host: updates would be stopped because safety cannot be measured."
+msgstr ""
+
+#: includes/dbm-update-guard.php:202
+msgid "free"
+msgstr ""
+
+#: includes/dbm-update-guard.php:219
+msgid "Database snapshot capability"
+msgstr ""
+
+#: includes/dbm-update-guard.php:221
+msgid "Test dump succeeded."
+msgstr ""
+
+#: includes/dbm-update-guard.php:221
+msgid "Test dump failed."
+msgstr ""
+
+#: includes/dbm-update-guard.php:226
+msgid "Loopback verification"
+msgstr ""
+
+#: includes/dbm-update-guard.php:228
+msgid "This host can verify updates automatically."
+msgstr ""
+
+#: includes/dbm-update-guard.php:228
+msgid "Updates will be marked \"could not verify\" instead of rolling back automatically."
+msgstr ""
+
+#: includes/dbm-update-guard.php:391
+msgid "Update stopped: whether Update Guard is switched on could not be read from the database just now. Nothing was changed. Try the update again."
+msgstr ""
+
+#: includes/dbm-update-guard.php:434
+msgid "Update stopped: could not create a restore point first, so this update was halted to protect your site. "
+msgstr ""
+
+#: includes/dbm-update-guard.php:482
+msgid "Update stopped: the restore point was created but the update could not be recorded for verification, so it was halted to protect your site."
+msgstr ""
+
+#: includes/dbm-update-guard.php:1172
+msgid "DevDome Update Guard:"
+msgstr ""
+
+#. translators: %s: plugin/theme name
+#: includes/dbm-update-guard.php:1175
+#, php-format
+msgid "Could not automatically verify the update of %s on this host. Please load your site and confirm it works."
+msgstr ""
+
+#: includes/dbm-update-guard.php:1178
+msgid "It works"
+msgstr ""
+
+#: includes/dbm-update-guard.php:1179
+msgid "Roll back"
+msgstr ""
+
+#: includes/devdome-tools-menu.php:68
+msgid "The DevDome suite dashboard could not be loaded."
+msgstr ""
